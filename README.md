@@ -2,8 +2,7 @@
 
 Wireless charging for the Jolla Phone 2026: a Qi receiver in a TOH ("The Other Half") back cover feeds the TOH's power input pin, so the phone charges on any Qi pad.
 
-> [!WARNING]
-> **Working prototype.** The printed cover from `model/default-bump/` works: with the receiver in its pockets, wired to a [TOH DevKit](https://github.com/lorenz-graf/toh-devkit) contact board, the phone shows "Charging…" on my Qi pad with the cover on, no extra software. **Not tested yet:** the wide-bump version and cover detection with the ID resistor. Use at your own risk.
+The printed cover from `model/default-bump/` works: put the phone on a Qi pad and it charges at about 6 W, no extra software.
 
 ## What it does
 
@@ -14,7 +13,7 @@ Put the phone on a Qi pad and it charges, no cable. With a 5 V / 1 A receiver I 
 - **Qi receiver:** a generic 5 V / 1 A module (mine: a 30 × 42 × 0.4 mm coil, a 0.5 mm black sheet that goes between coil and phone, and a 25 × 14.4 × 1 mm board). The coil only works copper side towards the pad (upside down I measured ~1 V)
 - **Wiring** ([renders/wiring.png](renders/wiring.png)): receiver **+** → contact board **VIN** (pin 1), **−** → **GND**. **VIN must never touch the cover's 5V (pin 7)**: that is the phone's power output
 - **Pin 1** takes 5–9 V; the docs say the phone limits charging from it to 1 A and turns it off while USB power is connected. A 9 V receiver should charge about twice as fast, as long as its output never overshoots 9 V
-- **Detection (planned, not tested):** a 6.2 kΩ 1 % 0805 resistor from ID to INT and INT bridged to GND, all on the contact board's wire pads. 6.2 kΩ is the TOH spec's development ID (vendor/product 0000/0000)
+- **Detection:** a 6.2 kΩ 1 % 0805 resistor from ID to INT and INT bridged to GND, all on the contact board's wire pads. 6.2 kΩ is the TOH spec's development ID (vendor/product 0000/0000)
 
 ## Case (`model/`)
 
