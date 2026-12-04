@@ -32,7 +32,7 @@ The community **cTOH-M** frame with pockets on the inside: the coil (+ black she
 ## Files
 
 - `model/`: see Case
-- `scripts/`: FreeCAD and Blender scripts for the models and images (`make_qi_cover.py`, `make_qi_cover_wide_bump.py`, `make_wide_bump.py`; run from `scripts/`). The cTOH-M source files come from Jolla's [toh-designs](https://github.com/sailfishos/toh-designs) (set `TOH_DESIGNS` to a clone)
+- `scripts/`: FreeCAD and Blender scripts for the models and images (`make_qi_cover.py`, `make_qi_cover_wide_bump.py`; run from `scripts/`). They build on the [TOH DevKit](https://github.com/lorenz-graf/toh-devkit)'s cover base (`scripts/ctohm_base.py`, `scripts/wide_bump.py`), cloned next to this repo; the cTOH-M source files come from Jolla's [toh-designs](https://github.com/sailfishos/toh-designs) (set `TOH_DESIGNS` to a clone)
 - `renders/`: overview images, receiver measurements, wiring
 
 ## Licences

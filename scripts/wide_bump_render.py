@@ -6,7 +6,7 @@ out = os.path.abspath(sys.argv[sys.argv.index("--") + 1])
 bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.ops.wm.stl_import(filepath=os.path.abspath("model/wide-bump/qi-cover-wide-bump.stl")); frame = bpy.context.selected_objects[0]
 bpy.ops.wm.stl_import(filepath=os.path.abspath("model/wide-bump/wide-bump.stl")); bump = bpy.context.selected_objects[0]
-# print pose (make_wide_bump.py: roof down at Z 0; assembled Z -6.2..-1.8) -> phone frame: z - 6.2
+# print pose (make_qi_cover_wide_bump.py: roof down at Z 0; assembled Z -6.2..-1.8) -> phone frame: z - 6.2
 bump.matrix_world = mathutils.Matrix.Translation((0, 0, -6.2))
 rot = mathutils.Matrix.Rotation(math.pi, 4, "Y")          # outside face (Z -3) towards +Z
 for o in (frame, bump): o.matrix_world = rot @ o.matrix_world

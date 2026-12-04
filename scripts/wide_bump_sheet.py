@@ -1,4 +1,4 @@
-# Overview image of the wide camera bump (make_wide_bump.py) on the Qi cover, from wide_bump_render.py's images.
+# Overview image of the wide camera bump (make_qi_cover_wide_bump.py) on the Qi cover, from wide_bump_render.py's images.
 # Usage (from this project's folder): python3 scripts/wide_bump_sheet.py <render_dir> renders/wide-bump.png
 import sys, math
 from PIL import Image, ImageDraw, ImageFont
