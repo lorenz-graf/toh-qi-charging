@@ -33,8 +33,6 @@ d.rounded_rectangle([X(21.85), Y(99.8), X(52.25), Y(57.4)], radius=64, outline=C
 d.rectangle([X(24.3), Y(54.1), X(49.8), Y(39.3)], outline=GRN, width=4)
 d.rectangle([X(27.0), Y(39.3), X(30.0), Y(12.5)], outline=RED, width=3)
 d.rectangle([X(25.0), Y(14.5), X(34.0), Y(9.5)], outline=RED, width=3)
-for r in (21.85, 28.65):
-    d.ellipse([X(37.05 - r), Y(78.6 + r), X(37.05 + r), Y(78.6 - r)], outline=PUR, width=2)
 dim((X(21.85), Y(101.5)), (X(52.25), Y(101.5)), "30.4", COP)
 dim((X(53.8), Y(99.8)), (X(53.8), Y(57.4)), "42.4", COP, side=1)
 dim((X(24.3), Y(37.6)), (X(49.8), Y(37.6)), "25.5", GRN, side=1)
@@ -50,12 +48,12 @@ def para(title, col, lines):
         d.text((tx, ty), l, fill=INK, font=f20); ty += 27
     ty += 18
 para("Coil pocket (copper)", COP, ["30.4 × 42.4, 0.9 deep → floor 0.5 mm", "coil 0.4 + black sheet 0.5 = 0.9",
-     "copper side down (towards the pad),", "black sheet up (towards the phone)", "centred on the back (on the ring)"])
+     "copper side down (towards the pad),", "black sheet up (towards the phone)", "centred on the back"])
 para("Board pocket (green)", GRN, ["25.5 × 14.8, 1.0 deep → floor 0.4 mm", "25.2 above the contact board (blue),", "3.7 below the coil, joined by a",
      "10 mm channel for the coil leads"])
 para("Wire groove + wire space (red)", RED, ["groove 3 wide, 1.0 deep: two wires from", "the board down to the contact board",
      "under the contact board: 9 × 5 pocket,", "0.5 below the indent floor (floor 0.3),", "not through: room for the solder joints,", "the 0805 resistor and the wires going up"])
-para("Magnet-ring recess (purple)", PUR, ["already in cTOH-M: Ø 43.7 – 57.3, 0.7 deep", "(for a MagSafe-style magnet ring).",
-     "Coil corners and the board reach into it:", "no magnet ring in this cover"])
+para("Frame", INK, ["the TOH DevKit's cleaned-up cTOH-M frame:", "magnet-ring recess and empty clip slots",
+     "filled, side-wall ribs removed"])
 para("Thickness", INK, ["plate stays 1.4 mm (same as the DevKit", "cover); nothing sticks out"])
 cv.save(res)

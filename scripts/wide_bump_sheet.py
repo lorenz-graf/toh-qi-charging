@@ -47,7 +47,7 @@ def para(title, col, lines):
 para("Why", INK, ["the stock bump is off-centre, so the phone", "rocks on it when the screen is pressed;",
      "now it lies on a 62.6 mm wide bar", "with the same 5.7 mm to both long edges"])
 para("Shape", ORG, ["copy of the stock bump, made wider:", "same 3.2 mm height, camera windows,", "cavity and tapered edge; one part",
-     "cone over the flash (Ø 6 → 10.1)", "~8 g"])
+     "cone over the flash (Ø 6.1 → 10.2)", "~8 g"])
 para("Fitting (same as the stock bump)", RED, ["put it into the cover's cutout from the", "inside, then put the cover on the phone;",
      "its tapered edge can't pass the cutout,", "the phone keeps it from falling in; no glue"])
 para("Print", BLUE, ["roof down on the bed (STL is in that pose),", "no supports"])
